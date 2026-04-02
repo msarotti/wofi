@@ -1,0 +1,106 @@
+/* ═══════════════════════════════════════════════════════════════
+   Wofi — style.css
+   Tema: Catppuccin Mocha · coerente con Waybar
+   ~/.config/wofi/style.css
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Variabili palette ── */
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ── Finestra principale ── */
+window {
+    background: rgba(21, 18, 27, 0.92);
+    border: 1px solid #313244;
+    border-radius: 14px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* ── Box esterno ── */
+#outer-box {
+    padding: 12px;
+    background: transparent;
+}
+
+/* ── Barra di ricerca ── */
+#input {
+    background: rgba(49, 50, 68, 0.7);
+    border: 1px solid rgba(137, 180, 250, 0.4);
+    border-radius: 10px;
+    color: #cdd6f4;
+    padding: 8px 14px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    caret-color: #89b4fa;
+    outline: none;
+}
+
+#input:focus {
+    border-color: rgba(137, 180, 250, 0.75);
+    background: rgba(49, 50, 68, 0.9);
+}
+
+/* placeholder */
+#input placeholder {
+    color: #585b70;
+}
+
+/* ── Scroll area ── */
+#scroll {
+    background: transparent;
+    border: none;
+    margin: 0;
+    padding: 0 2px;
+}
+
+/* ── Singola voce ── */
+#entry {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 7px 12px;
+    margin: 2px 0;
+    color: #a6adc8;
+    transition: all 0.15s ease;
+}
+
+#entry:hover,
+#entry:selected {
+    background: rgba(137, 180, 250, 0.12);
+    border-color: rgba(137, 180, 250, 0.35);
+    color: #cdd6f4;
+}
+
+/* ── Testo del nome app ── */
+#entry #text {
+    color: inherit;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ── Testo descrizione (sotto il nome) ── */
+#entry #sub-text {
+    color: #585b70;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+/* ── Icona ── */
+#entry image {
+    margin-right: 10px;
+}
+
+/* ── Separatore tra sezioni ── */
+#inner-box {
+    background: transparent;
+}
+
+/* ── Nessun risultato ── */
+#no-results {
+    color: #585b70;
+    font-size: 13px;
+    padding: 20px;
+}
